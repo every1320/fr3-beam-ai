@@ -1,0 +1,45 @@
+{
+  "note": "AI model trained at 1 dB error only; 0 dB = ideal measurement without quantisation",
+  "rows": [
+    {
+      "sigma_db": 0.0,
+      "Exhaustive (256)": 0.99855,
+      "Hierarchical (32)": 0.9772,
+      "Model-based (16)": 0.5742,
+      "AI (16)": 0.92895,
+      "AI + top-4 (20)": 0.98955
+    },
+    {
+      "sigma_db": 0.5,
+      "Exhaustive (256)": 0.95515,
+      "Hierarchical (32)": 0.92935,
+      "Model-based (16)": 0.55425,
+      "AI (16)": 0.91495,
+      "AI + top-4 (20)": 0.9763
+    },
+    {
+      "sigma_db": 1.0,
+      "Exhaustive (256)": 0.86475,
+      "Hierarchical (32)": 0.83975,
+      "Model-based (16)": 0.5446,
+      "AI (16)": 0.8834,
+      "AI + top-4 (20)": 0.91655
+    },
+    {
+      "sigma_db": 2.0,
+      "Exhaustive (256)": 0.69505,
+      "Hierarchical (32)": 0.6571,
+      "Model-based (16)": 0.51265,
+      "AI (16)": 0.7743,
+      "AI + top-4 (20)": 0.76965
+    },
+    {
+      "sigma_db": 3.0,
+      "Exhaustive (256)": 0.57685,
+      "Hierarchical (32)": 0.52,
+      "Model-based (16)": 0.47565,
+      "AI (16)": 0.6549,
+      "AI + top-4 (20)": 0.66525
+    }
+  ]
+}

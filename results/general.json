@@ -1,0 +1,40 @@
+{
+  "UMa test": {
+    "Model-based (no training)": {
+      "K1": 0.5446,
+      "K4": 0.7334
+    },
+    "Exhaustive (256)": 0.86475,
+    "AI trained on UMa": {
+      "K1": 0.8834,
+      "K4": 0.91655
+    },
+    "AI trained on UMi": {
+      "K1": 0.82145,
+      "K4": 0.8994
+    },
+    "AI trained on UMa+UMi": {
+      "K1": 0.8762,
+      "K4": 0.9147
+    }
+  },
+  "UMi test": {
+    "Model-based (no training)": {
+      "K1": 0.50905,
+      "K4": 0.6928
+    },
+    "Exhaustive (256)": 0.8573,
+    "AI trained on UMa": {
+      "K1": 0.8252,
+      "K4": 0.87785
+    },
+    "AI trained on UMi": {
+      "K1": 0.8689,
+      "K4": 0.9078
+    },
+    "AI trained on UMa+UMi": {
+      "K1": 0.86295,
+      "K4": 0.90685
+    }
+  }
+}

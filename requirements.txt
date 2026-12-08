@@ -1,0 +1,5 @@
+# Dashboard (Streamlit Community Cloud) - numpy-only inference
+streamlit>=1.50
+numpy>=1.26
+pandas>=2.0
+plotly>=5.20

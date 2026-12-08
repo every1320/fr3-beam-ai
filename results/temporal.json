@@ -1,0 +1,236 @@
+{
+  "horizons_ms": [
+    80,
+    160,
+    320,
+    640
+  ],
+  "report_period_ms": 80,
+  "history_ms": 640,
+  "n_windows": 9000,
+  "train": {
+    "epochs": 15,
+    "n_traj": 4000,
+    "n_traj_los_rich": 2000,
+    "best_val": 0.8640972222222223,
+    "train_s": 188.0698482990265
+  },
+  "by_horizon": {
+    "80": {
+      "AI temporal (GRU)": {
+        "K1": {
+          "top1": 0.7077777777777777,
+          "within1db": 0.892,
+          "within3db": 0.9595555555555556,
+          "loss_mean_db": 0.48488324880599976,
+          "loss_p90_db": 1.1003258228302002,
+          "loss_p99_db": 8.717167854309082
+        }
+      },
+      "AI spatial, hold (MLP)": {
+        "K1": {
+          "top1": 0.683,
+          "within1db": 0.8747777777777778,
+          "within3db": 0.9624444444444444,
+          "loss_mean_db": 0.4618031680583954,
+          "loss_p90_db": 1.2943542003631592,
+          "loss_p99_db": 7.255590915679932
+        }
+      },
+      "Model-based, hold": {
+        "K1": {
+          "top1": 0.3821111111111111,
+          "within1db": 0.5356666666666666,
+          "within3db": 0.7038888888888889,
+          "loss_mean_db": 2.7269210815429688,
+          "loss_p90_db": 8.601873397827148,
+          "loss_p99_db": 18.6944580078125
+        }
+      },
+      "Genie hold (true current best)": {
+        "K1": {
+          "top1": 0.9832222222222222,
+          "within1db": 0.9977777777777778,
+          "within3db": 0.9985555555555555,
+          "loss_mean_db": 0.013106969185173512,
+          "loss_p90_db": 0.0,
+          "loss_p99_db": 0.04385818541049957
+        }
+      },
+      "beam_changed_frac": 0.016777777777777777
+    },
+    "160": {
+      "AI temporal (GRU)": {
+        "K1": {
+          "top1": 0.7043333333333334,
+          "within1db": 0.8878888888888888,
+          "within3db": 0.9557777777777777,
+          "loss_mean_db": 0.5334084033966064,
+          "loss_p90_db": 1.1714576482772827,
+          "loss_p99_db": 9.989825248718262
+        }
+      },
+      "AI spatial, hold (MLP)": {
+        "K1": {
+          "top1": 0.6788888888888889,
+          "within1db": 0.8707777777777778,
+          "within3db": 0.9602222222222222,
+          "loss_mean_db": 0.4911838173866272,
+          "loss_p90_db": 1.3662223815917969,
+          "loss_p99_db": 7.879927158355713
+        }
+      },
+      "Model-based, hold": {
+        "K1": {
+          "top1": 0.37855555555555553,
+          "within1db": 0.5325555555555556,
+          "within3db": 0.7025555555555556,
+          "loss_mean_db": 2.7527873516082764,
+          "loss_p90_db": 8.65673542022705,
+          "loss_p99_db": 18.836259841918945
+        }
+      },
+      "Genie hold (true current best)": {
+        "K1": {
+          "top1": 0.9666666666666667,
+          "within1db": 0.9935555555555555,
+          "within3db": 0.9963333333333333,
+          "loss_mean_db": 0.043828822672367096,
+          "loss_p90_db": 0.0,
+          "loss_p99_db": 0.4646828770637512
+        }
+      },
+      "beam_changed_frac": 0.03333333333333333
+    },
+    "320": {
+      "AI temporal (GRU)": {
+        "K1": {
+          "top1": 0.6928888888888889,
+          "within1db": 0.8795555555555555,
+          "within3db": 0.9491111111111111,
+          "loss_mean_db": 0.630008339881897,
+          "loss_p90_db": 1.3337310552597046,
+          "loss_p99_db": 12.94178581237793
+        }
+      },
+      "AI spatial, hold (MLP)": {
+        "K1": {
+          "top1": 0.6645555555555556,
+          "within1db": 0.8597777777777778,
+          "within3db": 0.9534444444444444,
+          "loss_mean_db": 0.5672175288200378,
+          "loss_p90_db": 1.5345786809921265,
+          "loss_p99_db": 9.190078735351562
+        }
+      },
+      "Model-based, hold": {
+        "K1": {
+          "top1": 0.37144444444444447,
+          "within1db": 0.5248888888888888,
+          "within3db": 0.6985555555555556,
+          "loss_mean_db": 2.8246681690216064,
+          "loss_p90_db": 8.75168514251709,
+          "loss_p99_db": 19.104948043823242
+        }
+      },
+      "Genie hold (true current best)": {
+        "K1": {
+          "top1": 0.937,
+          "within1db": 0.9805555555555555,
+          "within3db": 0.9895555555555555,
+          "loss_mean_db": 0.12005726248025894,
+          "loss_p90_db": 0.0,
+          "loss_p99_db": 3.1671106815338135
+        }
+      },
+      "beam_changed_frac": 0.063
+    },
+    "640": {
+      "AI temporal (GRU)": {
+        "K1": {
+          "top1": 0.6622222222222223,
+          "within1db": 0.8516666666666667,
+          "within3db": 0.9343333333333333,
+          "loss_mean_db": 0.8598995804786682,
+          "loss_p90_db": 1.7767738103866577,
+          "loss_p99_db": 16.643482208251953
+        }
+      },
+      "AI spatial, hold (MLP)": {
+        "K1": {
+          "top1": 0.6368888888888888,
+          "within1db": 0.8343333333333334,
+          "within3db": 0.9375555555555556,
+          "loss_mean_db": 0.79384845495224,
+          "loss_p90_db": 1.8976837396621704,
+          "loss_p99_db": 14.144810676574707
+        }
+      },
+      "Model-based, hold": {
+        "K1": {
+          "top1": 0.3562222222222222,
+          "within1db": 0.5085555555555555,
+          "within3db": 0.6885555555555556,
+          "loss_mean_db": 3.011758804321289,
+          "loss_p90_db": 9.362059593200684,
+          "loss_p99_db": 21.061857223510742
+        }
+      },
+      "Genie hold (true current best)": {
+        "K1": {
+          "top1": 0.8826666666666667,
+          "within1db": 0.9533333333333334,
+          "within3db": 0.9733333333333334,
+          "loss_mean_db": 0.34006941318511963,
+          "loss_p90_db": 0.05301666259765625,
+          "loss_p99_db": 12.501993179321289
+        }
+      },
+      "beam_changed_frac": 0.11733333333333333
+    }
+  },
+  "by_group": {
+    "LOS": {
+      "n": 1022,
+      "AI temporal (GRU)": 0.7289628180039139,
+      "AI spatial, hold (MLP)": 0.7309197651663405,
+      "Model-based, hold": 0.6917808219178082,
+      "Genie hold (true current best)": 0.7749510763209393
+    },
+    "NLOS": {
+      "n": 7978,
+      "AI temporal (GRU)": 0.8673853096014038,
+      "AI spatial, hold (MLP)": 0.8475808473301579,
+      "Model-based, hold": 0.4850839809476059,
+      "Genie hold (true current best)": 0.9761845073953371
+    },
+    "3-20 km/h": {
+      "n": 2799,
+      "AI temporal (GRU)": 0.8492318685244731,
+      "AI spatial, hold (MLP)": 0.8435155412647374,
+      "Model-based, hold": 0.5201857806359415,
+      "Genie hold (true current best)": 0.9724901750625223
+    },
+    "20-40 km/h": {
+      "n": 3186,
+      "AI temporal (GRU)": 0.8722536095417451,
+      "AI spatial, hold (MLP)": 0.8499686126804771,
+      "Model-based, hold": 0.49686126804770875,
+      "Genie hold (true current best)": 0.9569993722536095
+    },
+    "40-60 km/h": {
+      "n": 3015,
+      "AI temporal (GRU)": 0.8321724709784412,
+      "AI spatial, hold (MLP)": 0.8092868988391376,
+      "Model-based, hold": 0.5101160862354892,
+      "Genie hold (true current best)": 0.9316749585406302
+    },
+    "LOS, 40-60 km/h": {
+      "n": 332,
+      "AI temporal (GRU)": 0.7168674698795181,
+      "AI spatial, hold (MLP)": 0.6295180722891566,
+      "Model-based, hold": 0.5993975903614458,
+      "Genie hold (true current best)": 0.6445783132530121
+    }
+  }
+}

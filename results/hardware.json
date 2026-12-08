@@ -1,0 +1,158 @@
+{
+  "profile": {
+    "phase_bits": 5,
+    "phase_err_deg": 6.0,
+    "gain_err_db": 0.6,
+    "fail_rate": 0.03
+  },
+  "severity": [
+    {
+      "severity": 0.0,
+      "phase_err_deg": 0.0,
+      "gain_err_db": 0.0,
+      "fail_rate": 0.0,
+      "best_beam_gain_change_db": -0.012271763756871223,
+      "Exhaustive (256)": 0.8661,
+      "Hierarchical (32)": 0.8437,
+      "Model-based (nominal patterns)": {
+        "K1": 0.5128,
+        "K4": 0.7185,
+        "NLOS_K1": 0.47099874156275023
+      },
+      "AI, simulation only": {
+        "K1": 0.8571,
+        "K4": 0.9133,
+        "NLOS_K1": 0.8517332113030546
+      },
+      "AI + 2000 field samples": {
+        "K1": 0.8485,
+        "K4": 0.9111,
+        "NLOS_K1": 0.8489875300308889
+      }
+    },
+    {
+      "severity": 0.5,
+      "phase_err_deg": 3.0,
+      "gain_err_db": 0.3,
+      "fail_rate": 0.015,
+      "best_beam_gain_change_db": -0.21334326267242432,
+      "Exhaustive (256)": 0.8646,
+      "Hierarchical (32)": 0.8409,
+      "Model-based (nominal patterns)": {
+        "K1": 0.3034,
+        "K4": 0.6523,
+        "NLOS_K1": 0.27719940510239105
+      },
+      "AI, simulation only": {
+        "K1": 0.6466,
+        "K4": 0.8824,
+        "NLOS_K1": 0.6486672005491363
+      },
+      "AI + 2000 field samples": {
+        "K1": 0.8256,
+        "K4": 0.9026,
+        "NLOS_K1": 0.8336574762612974
+      }
+    },
+    {
+      "severity": 1.0,
+      "phase_err_deg": 6.0,
+      "gain_err_db": 0.6,
+      "fail_rate": 0.03,
+      "best_beam_gain_change_db": -0.404251366853714,
+      "Exhaustive (256)": 0.8644,
+      "Hierarchical (32)": 0.8412,
+      "Model-based (nominal patterns)": {
+        "K1": 0.309,
+        "K4": 0.6889,
+        "NLOS_K1": 0.2682759409678526
+      },
+      "AI, simulation only": {
+        "K1": 0.6351,
+        "K4": 0.8859,
+        "NLOS_K1": 0.6275025740761927
+      },
+      "AI + 2000 field samples": {
+        "K1": 0.8306,
+        "K4": 0.9017,
+        "NLOS_K1": 0.8313694085344926
+      }
+    },
+    {
+      "severity": 2.0,
+      "phase_err_deg": 12.0,
+      "gain_err_db": 1.2,
+      "fail_rate": 0.06,
+      "best_beam_gain_change_db": -0.8081825971603394,
+      "Exhaustive (256)": 0.8631,
+      "Hierarchical (32)": 0.839,
+      "Model-based (nominal patterns)": {
+        "K1": 0.2315,
+        "K4": 0.6326,
+        "NLOS_K1": 0.20260839720855736
+      },
+      "AI, simulation only": {
+        "K1": 0.4325,
+        "K4": 0.8347,
+        "NLOS_K1": 0.4216908820501087
+      },
+      "AI + 2000 field samples": {
+        "K1": 0.8127,
+        "K4": 0.9001,
+        "NLOS_K1": 0.8190138428097472
+      }
+    },
+    {
+      "severity": 3.0,
+      "phase_err_deg": 18.0,
+      "gain_err_db": 1.7999999999999998,
+      "fail_rate": 0.09,
+      "best_beam_gain_change_db": -1.3086838722229004,
+      "Exhaustive (256)": 0.8685,
+      "Hierarchical (32)": 0.841,
+      "Model-based (nominal patterns)": {
+        "K1": 0.1608,
+        "K4": 0.4361,
+        "NLOS_K1": 0.13991534149410823
+      },
+      "AI, simulation only": {
+        "K1": 0.309,
+        "K4": 0.7736,
+        "NLOS_K1": 0.29481752659878735
+      },
+      "AI + 2000 field samples": {
+        "K1": 0.8183,
+        "K4": 0.9028,
+        "NLOS_K1": 0.8234755748770164
+      }
+    }
+  ],
+  "n_field": 2000,
+  "data_efficiency": {
+    "severity": 2.0,
+    "n": [
+      100,
+      300,
+      1000,
+      3000,
+      6000
+    ],
+    "finetune": [
+      0.6915,
+      0.7503,
+      0.8065,
+      0.8284,
+      0.8344
+    ],
+    "scratch": [
+      0.5732,
+      0.6539,
+      0.7193,
+      0.7588,
+      0.7941
+    ],
+    "sim_only": 0.4325,
+    "model_based": 0.2315,
+    "exhaustive": 0.8631
+  }
+}

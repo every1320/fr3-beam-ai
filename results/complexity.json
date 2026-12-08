@@ -1,0 +1,11 @@
+{
+  "mlp_params": 203520,
+  "mlp_macs": 200960,
+  "gru_params": 728576,
+  "gru_macs": 5574656,
+  "gru_hidden": 256,
+  "mlp_latency_ms_numpy": 0.045775000216963235,
+  "gru_latency_ms_numpy": 0.807455500080323,
+  "model_based_latency_ms_numpy": 0.06579649993909698,
+  "model_based_grid_points": 16959
+}

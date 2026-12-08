@@ -1,0 +1,6 @@
+# Full pipeline (data generation, training, figures)
+-r requirements.txt
+torch>=2.2
+matplotlib>=3.8
+reportlab>=4.0   # PDF report only
+pillow>=10
