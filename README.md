@@ -1,11 +1,19 @@
 # fr3-beam-ai — AI beam prediction for a 7 GHz (6G FR3) 16×16 array
 
+[![Open the live dashboard](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://fr3-beam-ai.streamlit.app)
+
+**Live demo:** <https://fr3-beam-ai.streamlit.app>. Drop a user in the cell, toggle an imperfect array, and compare how
+the full sweep, hierarchical search, model-based fit and AI pick one of 256 beams. No install needed. A sleeping app
+takes about 30 s to wake up.
+
+**Full write-up:** [fr3-beam-ai report (PDF, 10 pages)](fr3-beam-ai_report.pdf).
+
 A 256-element base-station array has **256 narrow beams**. Finding the best one by sweeping all of them costs
 reference-signal overhead and latency every time a user moves. This project measures only **16 wide beams** and
 uses small neural networks to predict the best narrow beam — now (spatial, 3GPP BM-Case1) and up to 640 ms ahead
 (temporal, BM-Case2) — and compares them honestly with classical, non-AI procedures.
 
-**Live dashboard:** _add your Streamlit link here_ · **License:** MIT
+**License:** MIT
 
 ![Accuracy vs overhead](results/figures/fig1_overhead_tradeoff.png)
 
@@ -119,7 +127,7 @@ pip install -r requirements-train.txt
 python pipeline.py              # data -> spatial -> temporal -> hardware -> general -> noise -> complexity -> figures -> export
 python -m tests.test_sanity     # physics / implementation checks (beam gains, noise-free sweep = 100 %, ...)
 python make_report.py           # PDF report (fr3-beam-ai_report.pdf) from the current results
-streamlit run streamlit_app.py  # dashboard (numpy only; needs requirements.txt)
+streamlit run streamlit_app.py  # dashboard (numpy only; needs requirements.txt), deployed at https://fr3-beam-ai.streamlit.app
 ```
 
 The full pipeline takes about 15 minutes on a 2-core laptop CPU and needs no GPU. Each stage can be run alone
